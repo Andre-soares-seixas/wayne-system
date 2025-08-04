@@ -1,0 +1,92 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #fff8e1;
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(to right, #1e1e1e, #2e2e2e, #3e3e3e);
+}
+
+body.login-bg {
+  background: url('img/wayne-logo.png') no-repeat center center fixed;
+  background-size: cover;
+}
+
+header {
+  background: #111;
+  text-align: center;
+  padding: 1.5em;
+  box-shadow: 0 0 15px #ffeb3b;
+  border-bottom: 2px solid #ffeb3b;
+}
+
+h1, h2 {
+  color: #ffeb3b;
+  text-shadow: 0 0 8px #ffeb3b;
+}
+
+input, button, select {
+  padding: 0.7em;
+  margin: 0.5em 0;
+  border: none;
+  border-radius: 5px;
+  background: #222;
+  color: #fff8e1;
+  box-shadow: 0 0 5px #ffeb3b;
+}
+
+button:hover {
+  background: #ffeb3b;
+  color: #000;
+  cursor: pointer;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1em;
+  background: #1c1c1c;
+  box-shadow: 0 0 10px #ffeb3b;
+}
+
+th, td {
+  border: 1px solid #444;
+  padding: 0.7em;
+  text-align: left;
+  color: #fff8e1;
+}
+
+.dashboard-box {
+  background: #111;
+  padding: 1em;
+  margin: 1em 0;
+  border-radius: 10px;
+  border: 1px solid #ffeb3b;
+  box-shadow: 0 0 10px #ffeb3b;
+}
+
+.hidden {
+  display: none;
+}
+
+body.batman-bg {
+  background: url('img/batman.jpg') no-repeat center center fixed;
+  background-size: cover;
+}
+
+body.alfred-bg {
+  background: url('img/alfred.jpg') no-repeat center center fixed;
+  background-size: cover;
+}
+
+body.lucius-bg {
+  background: url('img/robo.jpg') no-repeat center center fixed;
+  background-size: cover;
+}
+
+main {
+  background-color: rgba(0, 0, 0, 0.7);
+  padding: 2em;
+  border-radius: 12px;
+  max-width: 1000px;
+  margin: auto;
+}

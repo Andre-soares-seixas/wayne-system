@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Indústrias Wayne - Segurança</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="icon" href="icon/wayne-logo.png" type="image/png" />
+</head>
+<body class="login-bg"> <!-- Adicionada classe para o fundo inicial -->
+
+  <header>
+    <h1>Indústrias Wayne - Sistema de Segurança</h1>
+  </header>
+
+  <main>
+    <!-- Login -->
+    <section id="login-section">
+      <h2>Login</h2>
+      <input type="text" id="username" placeholder="Usuário" required />
+      <input type="password" id="password" placeholder="Senha" required />
+      <button onclick="login()"><i class="fas fa-sign-in-alt"></i> Entrar</button>
+    </section>
+
+    <!-- Dashboard -->
+    <section id="dashboard-section" class="hidden">
+      <h2>Dashboard</h2>
+      <div class="dashboard-box">
+        <p><strong>Usuário:</strong> <span id="user-info"></span></p>
+        <p><strong>Tipo:</strong> <span id="role-info"></span></p>
+        <p><strong>Dispositivos cadastrados:</strong> <span id="resource-count">0</span></p>
+      </div>
+
+      <!-- Imagem do usuário -->
+      <img
+        id="user-img"
+        src=""
+        alt="Imagem do usuário"
+        style="display:none; width:200px; margin-top: 10px;"
+      />
+
+      <button onclick="logout()"><i class="fas fa-sign-out-alt"></i> Sair</button>
+    </section>
+
+    <!-- Gestão de Recursos -->
+    <section id="resource-section" class="hidden">
+      <h2>Gerenciar Recursos</h2>
+      <input type="text" id="resource-name" placeholder="Nome do Recurso" />
+      <select id="resource-type">
+        <option value="equipamento">Equipamento</option>
+        <option value="veiculo">Veículo</option>
+        <option value="dispositivo">Dispositivo de Segurança</option>
+      </select>
+      <button onclick="addResource()"><i class="fas fa-plus-circle"></i> Adicionar</button>
+      <table id="resource-table">
+        <thead>
+          <tr>
+            <th>Nome</th>
+            <th>Tipo</th>
+            <th>Ações</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </section>
+  </main>
+
+  <script src="main.js"></script>
+</body>
+</html>
